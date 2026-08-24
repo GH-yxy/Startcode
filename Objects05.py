@@ -1,0 +1,2 @@
+print('kakuya')
+print('kakuya')
